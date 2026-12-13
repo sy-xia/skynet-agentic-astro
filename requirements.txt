@@ -1,0 +1,6 @@
+numpy
+scipy
+astropy
+sep
+matplotlib
+gaiadr3-zeropoint
