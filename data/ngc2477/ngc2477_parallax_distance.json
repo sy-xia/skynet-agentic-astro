@@ -1,0 +1,11 @@
+{
+ "n": 314,
+ "plx_wmean_raw": 0.6961,
+ "zpt_median": -0.036,
+ "plx_wmean_corr": 0.7225,
+ "plx_stat_err": 0.0007,
+ "plx_sys_floor": 0.01,
+ "dist_pc": 1384.0,
+ "DM0_parallax": 10.706,
+ "eDM0_parallax": 0.03
+}
